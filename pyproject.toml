@@ -35,3 +35,4 @@ force-sort-within-sections = true
 jupyterlab = "4.2.3"
 pandas = "2.2.2"
 scikit-learn = "1.5.1"
+matplotlib = "^3.10.6"
